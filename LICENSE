@@ -1,0 +1,58 @@
+MIT License
+
+Copyright (c) 2026 X-Ray Image Search Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DATASET ATTRIBUTIONS:
+
+This project uses the following publicly available datasets from Kaggle:
+
+1. NIH Chest X-rays Sample
+   Source: https://www.kaggle.com/datasets/nih-chest-xrays/sample
+2. Fracture Multi-Region X-ray Data
+   Source: https://www.kaggle.com/datasets/bmadushanirodrigo/fracture-multi-region-x-ray-data
+3. Tuberculosis (TB) Chest X-ray Dataset
+   Source: https://www.kaggle.com/datasets/tawsifurrahman/tuberculosis-tb-chest-xray-dataset
+4. Dental Radiography
+   Source: https://www.kaggle.com/datasets/imtkaggleteam/dental-radiography
+5. Bone Fracture Detection Using X-rays
+   Source: https://www.kaggle.com/datasets/vuppalaadithyasairam/bone-fracture-detection-using-xrays
+6. UNIFESP X-ray Body Part Classification
+   Source: https://www.kaggle.com/datasets/felipekitamura/unifesp-xray-bodypart-classification
+
+Please refer to the individual dataset pages for their specific licenses and terms of use.
+
+---
+
+MODEL ATTRIBUTIONS:
+
+This project uses the following pre-trained models:
+
+1. CLIP (ViT-B/32) by OpenAI
+   Source: https://github.com/openai/CLIP
+   License: MIT License
+2. Sentence-Transformers (all-MiniLM-L6-v2)
+   Source: https://www.sbert.net/
+   License: Apache 2.0 License
+3. ResNet50 (PyTorch implementation)
+   Source: https://pytorch.org/vision/stable/models.html
+   License: BSD License

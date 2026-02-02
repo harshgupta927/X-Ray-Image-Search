@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Data
+data/images/
+data/*.npy
+*.jpg
+*.png
+*.jpeg
+
+# Models
+models/*.pkl
+models/*.npy
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle
+.kaggle/
+kaggle.json
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
