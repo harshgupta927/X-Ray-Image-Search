@@ -356,11 +356,6 @@ Date: January 2026
 
 ---
 
-## 📧 Contact
-
-For questions or issues, please contact the project maintainer.
-
----
 
 **⭐ If you find this project useful, please star the repository!**
 # X-Ray-Image-Search
